@@ -147,7 +147,7 @@ window.PROJECTS = [
 window.TESTIMONIALS = [
   {
     quote:
-      'Rare mix of taste and rigor. Every interaction had a reason, and the prototypes made decisions easy for the whole team.',
+      'Isabelle played an indispensable role in bringing diverse talents together around a shared vision on Star Wars: Visions. Her refreshing yet precise communication left a lasting impression. I would gladly work with her again.',
     name: 'Serang Chung',
     title: 'Novelist & Screenwriter, Star Wars: Visions',
   },
