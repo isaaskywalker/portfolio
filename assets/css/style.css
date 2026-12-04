@@ -433,6 +433,33 @@ body.no-scroll { overflow: hidden; }
 .stars { display: flex; gap: 3px; margin-bottom: 16px; }
 .stars i { width: 10px; height: 10px; background: var(--blue); display: block; }
 
+/* Testimonial: clickable cards + full-text popup */
+.t-open { cursor: pointer; }
+.slide-foot { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+.t-more { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; white-space: nowrap; opacity: .7; transition: opacity .3s, transform .4s var(--ease); }
+.t-open:hover .t-more { opacity: 1; transform: translateX(3px); }
+.slide .t-more { margin-top: 32px; }
+.t-card .t-more { color: var(--blue); }
+.teaser-quote.t-open .t-more { font-size: 15px; color: var(--blue); vertical-align: middle; margin-left: 8px; letter-spacing: 0; }
+.teaser-quote.t-open:hover { color: #000; }
+
+.t-modal { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; padding: 24px 16px; visibility: hidden; }
+.t-modal.is-open { visibility: visible; }
+.t-modal-backdrop { position: absolute; inset: 0; background: rgba(20, 20, 24, .55); opacity: 0; transition: opacity .35s ease; cursor: pointer; }
+.t-modal.is-open .t-modal-backdrop { opacity: 1; }
+.t-modal-card {
+  position: relative; width: min(720px, 100%); max-height: calc(100svh - 48px); overflow-y: auto; overscroll-behavior: contain;
+  background: var(--bg); border-radius: 24px; padding: clamp(28px, 5vw, 56px);
+  opacity: 0; transform: translateY(24px) scale(.98); transition: opacity .35s ease, transform .5s var(--ease);
+}
+.t-modal.is-open .t-modal-card { opacity: 1; transform: none; }
+.t-modal-close { position: absolute; top: 16px; right: 16px; }
+.t-modal-body p { font-size: clamp(18px, 1.8vw, 21px); line-height: 1.6; margin: 0 0 1em; color: var(--ink); }
+.t-modal-body p:first-child::before { content: '“'; display: block; font-family: 'Inkbleed Blurred'; font-size: 64px; line-height: .6; height: 28px; color: var(--blue); }
+.t-modal-person { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
+.t-modal-person .person { margin-top: 0; }
+.t-modal-person .avatar { background: var(--blue); color: #fff; }
+
 /* ==========================================================================
    Footer
    ========================================================================== */
