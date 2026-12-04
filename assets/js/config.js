@@ -152,14 +152,14 @@ window.TESTIMONIALS = [
     title: 'Novelist & Screenwriter, Star Wars: Visions',
   },
   {
-    quote: 'Our design system finally feels like one product. The motion spec alone saved us months.',
-    name: 'Alex Kim',
-    title: 'Engineering Manager, Atlas Inc.',
+    quote: 'Flexible, responsive and genuinely thoughtful. Her excellent communication made working together a pleasure. She is someone I would gladly work with again, and I wholeheartedly recommend her.',
+    name: 'Sungbo Lee',
+    title: 'Former Lead Producer, DEX101',
   },
   {
-    quote: 'Brought clarity to a messy brief and delivered work that people still talk about.',
-    name: 'Morgan Lee',
-    title: 'Creative Director, Nook Press',
+    quote: 'A quick learner with an inquisitive mind, Isabelle harnesses AI to develop creative solutions and generously shares her knowledge with others. She is exactly the kind of talent the AI era calls for.',
+    name: 'Seungkyu Park',
+    title: 'Software Engineer & Technical Author, Kakao Entertainment',
   },
   {
     quote: 'Fast, thoughtful, and genuinely fun to work with. The onboarding redesign moved our core metric.',
