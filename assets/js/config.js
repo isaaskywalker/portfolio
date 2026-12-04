@@ -152,13 +152,13 @@ window.TESTIMONIALS = [
   {
     quote:
       'Isabelle played an indispensable role in bringing diverse talents together around a shared vision on Star Wars: Visions. Her refreshing yet precise communication left a lasting impression. I would gladly work with her again.',
-    full: ``, // ← 클릭 시 팝업에 보일 전문을 여기에 붙여넣으세요
+    full: `During the Star Wars: Visions project, Isabelle played an indispensable role in bringing people with diverse responsibilities together around a wonderful shared vision and helping them work seamlessly as a team. I was particularly struck by her refreshing yet precise way of communicating. She is someone I would gladly work with again, anytime.`, // ← 클릭 시 팝업에 보일 전문을 여기에 붙여넣으세요
     name: 'Serang Chung',
     title: 'Novelist & Screenwriter, Star Wars: Visions',
   },
   {
     quote: 'Flexible, responsive and genuinely thoughtful. Her excellent communication made working together a pleasure. She is someone I would gladly work with again, and I wholeheartedly recommend her.',
-    full: ``,
+    full: `As the former lead producer of the YouTube channel DEX101, I had the pleasure of collaborating with Isabelle on various projects. She consistently responded to last-minute requests with remarkable flexibility and efficiency, and her excellent communication skills made working together a genuinely enjoyable experience. Beyond her professionalism and strong sense of responsibility, what stood out was her thoughtfulness towards those she worked with. She is someone I would gladly work with again, given the opportunity. I wholeheartedly recommend her!`,
     name: 'Sungbo Lee',
     title: 'Former Lead Producer, DEX101',
   },
@@ -166,7 +166,7 @@ window.TESTIMONIALS = [
     quote: 'A quick learner with an inquisitive mind, Isabelle harnesses AI to develop creative solutions and generously shares her knowledge with others. She is exactly the kind of talent the AI era calls for.',
     full: ``,
     name: 'Seungkyu Park',
-    title: 'Software Engineer & Technical Author, Kakao Entertainment',
+    title: 'Applied AI Engineer, Kakao Entertainment',
   },
   {
     quote: 'Fast, thoughtful, and genuinely fun to work with. The onboarding redesign moved our core metric.',
