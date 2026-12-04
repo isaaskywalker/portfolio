@@ -405,6 +405,8 @@ body.no-scroll { overflow: hidden; }
 .person { display: flex; align-items: center; gap: 14px; margin-top: 32px; }
 .avatar { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: rgba(255,255,255,.18); flex-shrink: 0; }
 .slide:nth-child(even) .avatar { background: var(--blue); color: #fff; }
+.avatar { overflow: hidden; }
+.avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .person-name { font-weight: 700; }
 .person-title { font-size: 14px; opacity: .7; }
 .slider-ui { display: flex; align-items: center; gap: 20px; margin-top: 28px; }

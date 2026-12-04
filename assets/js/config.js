@@ -146,12 +146,15 @@ window.PROJECTS = [
 /* 추천사
    - quote: 카드에 보이는 짧은 인용문
    - full : 카드를 클릭하면 팝업으로 보이는 전문 (비워두면 quote가 그대로 보임)
-            문단을 나누려면 빈 줄을 넣으세요. 백틱(`)으로 감싸면 여러 줄로 쓸 수 있어요. */
+            문단을 나누려면 빈 줄을 넣으세요. 백틱(`)으로 감싸면 여러 줄로 쓸 수 있어요.
+   - photo: 이름 옆 동그라미에 들어갈 사진 (예: 'assets/img/people/이름.jpg', 정사각형 권장)
+            비워두면 이니셜이 보여요. */
 window.TESTIMONIALS = [
   {
     quote:
       'Isabelle played an indispensable role in bringing diverse talents together around a shared vision on Star Wars: Visions. Her refreshing yet precise communication left a lasting impression. I would gladly work with her again.',
     full: `During the Star Wars: Visions project, Isabelle played an indispensable role in bringing people with diverse responsibilities together around a wonderful shared vision and helping them work seamlessly as a team. I was particularly struck by her refreshing yet precise way of communicating. She is someone I would gladly work with again, anytime.`, // ← 클릭 시 팝업에 보일 전문을 여기에 붙여넣으세요
+    photo: 'assets/img/people/serang-chung.jpg',
     name: 'Serang Chung',
     title: 'Novelist & Screenwriter, Star Wars: Visions',
   },

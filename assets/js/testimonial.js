@@ -5,7 +5,7 @@
   const initials = (n) => n.split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase();
   const more = '<span class="t-more">Read full <span aria-hidden="true">↗</span></span>';
   const openAttrs = (i, t) => `data-t="${i}" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Read full testimonial from ${esc(t.name)}"`;
-  const person = (t) => `<div class="person"><span class="avatar">${esc(initials(t.name))}</span><div><div class="person-name">${esc(t.name)}</div><div class="person-title">${esc(t.title)}</div></div></div>`;
+  const person = (t) => `<div class="person"><span class="avatar">${t.photo ? `<img src="${esc(t.photo)}" alt="" loading="lazy" decoding="async">` : esc(initials(t.name))}</span><div><div class="person-name">${esc(t.name)}</div><div class="person-title">${esc(t.title)}</div></div></div>`;
 
   /* Home teaser */
   const teaser = document.getElementById('teaserQuote');
