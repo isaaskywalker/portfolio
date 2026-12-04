@@ -154,7 +154,7 @@ window.TESTIMONIALS = [
     quote:
       'Isabelle played an indispensable role in bringing diverse talents together around a shared vision on Star Wars: Visions. Her refreshing yet precise communication left a lasting impression. I would gladly work with her again.',
     full: `During the Star Wars: Visions project, Isabelle played an indispensable role in bringing people with diverse responsibilities together around a wonderful shared vision and helping them work seamlessly as a team. I was particularly struck by her refreshing yet precise way of communicating. She is someone I would gladly work with again, anytime.`, // ← 클릭 시 팝업에 보일 전문을 여기에 붙여넣으세요
-    photo: 'assets/img/people/serang-chung.jpg',
+    photo: 'assets/img/people/writer.jpg',
     name: 'Serang Chung',
     title: 'Novelist & Screenwriter, Star Wars: Visions',
   },
