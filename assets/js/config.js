@@ -8,19 +8,19 @@
 
 window.SITE = {
   name: 'Isabelle Choi',
-  role: 'Product & Interaction Designer',
+  role: 'Product & Creative Designer',
   location: 'Seoul, KR',
   timezone: 'Asia/Seoul',
   available: true, // 상단 "Available for work" 배지 표시 여부
   portrait: null, // About 페이지 사진. 예: 'assets/img/me.jpg' (없으면 픽셀 "Hi!" 애니메이션)
 
   // 푸터 아이콘 링크
-  email: 'hello@yourdomain.com',
+  email: 'shojoengineer@gmail.com',
   twitter: 'https://x.com/bingsome',
   linkedin: 'https://www.linkedin.com/in/isabelleyoorichoi/',
 
   intro:
-    'I design interfaces that feel alive — products where every tap, scroll and hover has a reason to move.',
+    'I design interfaces that feel alive - products where every tap, scroll and hover has a reason to move.',
 };
 
 window.PROJECTS = [
@@ -148,8 +148,8 @@ window.TESTIMONIALS = [
   {
     quote:
       'Rare mix of taste and rigor. Every interaction had a reason, and the prototypes made decisions easy for the whole team.',
-    name: 'Jamie Park',
-    title: 'Head of Product, Pulse Fintech',
+    name: 'Serang Chung',
+    title: 'Novelist & Screenwriter, Star Wars: Visions',
   },
   {
     quote: 'Our design system finally feels like one product. The motion spec alone saved us months.',
