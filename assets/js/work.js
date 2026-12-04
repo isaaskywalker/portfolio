@@ -69,7 +69,7 @@
       <span class="eyebrow">${esc(p.category)} · ${esc(p.year)}</span>
       <h2 class="h-display" data-split>${esc(p.title)}</h2>
       <p class="lead" style="margin-top:24px" data-reveal>${esc(p.summary)}</p>
-      <div class="viewer-hero" data-reveal>${coverHTML(p)}</div>
+      <div class="viewer-hero${p.image ? ' is-image' : ''}" data-reveal>${coverHTML(p)}</div>
       <dl class="viewer-meta" data-reveal>
         <div><dt>Client</dt><dd>${esc(p.client)}</dd></div>
         <div><dt>Role</dt><dd>${esc(p.role)}</dd></div>
