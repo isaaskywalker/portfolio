@@ -8,7 +8,7 @@
 
 window.SITE = {
   name: 'Isabelle Choi',
-  role: 'Product & Creative Designer',
+  role: 'Art Director & Creative Designer',
   location: 'Seoul, KR',
   timezone: 'Asia/Seoul',
   available: true, // 상단 "Available for work" 배지 표시 여부
@@ -32,7 +32,7 @@ window.PROJECTS = [
     role: 'Type & Motion Design',
     tools: ['Glyphs', 'Figma', 'After Effects'],
     summary:
-      'A variable-feel type family that bleeds from blurred ink into crisp soft strokes — designed for screens that move.',
+      'A variable-feel type family that bleeds from blurred ink into crisp soft strokes - designed for screens that move.',
     cover: { bg: '#155DFD', fg: '#FFFFFF', pattern: 'pixels', glyph: 'Aa' },
     image: 'assets/img/inkbleed/cover.jpg',
     gallery: [
