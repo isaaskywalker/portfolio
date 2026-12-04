@@ -35,6 +35,9 @@ window.PROJECTS = [
       'A variable-feel type family that bleeds from blurred ink into crisp soft strokes — designed for screens that move.',
     cover: { bg: '#155DFD', fg: '#FFFFFF', pattern: 'pixels', glyph: 'Aa' },
     image: 'assets/img/inkbleed/cover.jpg',
+    gallery: [
+      'assets/img/inkbleed/1.jpg',
+    ],
     likes: 128,
     views: 2410,
     featured: true,
