@@ -12,7 +12,6 @@ window.SITE = {
   location: 'Seoul, KR',
   timezone: 'Asia/Seoul',
   available: true, // 상단 "Available for work" 배지 표시 여부
-  portrait: null, // About 페이지 사진. 예: 'assets/img/me.jpg' (없으면 픽셀 "Hi!" 애니메이션)
 
   // 푸터 아이콘 링크
   email: 'shojoengineer@gmail.com',
