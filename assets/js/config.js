@@ -1,0 +1,182 @@
+/* ==========================================================================
+   사이트 콘텐츠 설정 파일
+   --------------------------------------------------------------------------
+   이 파일만 수정하면 모든 페이지의 이름, 링크, 프로젝트, 추천사가 바뀝니다.
+   - 프로젝트 이미지: assets/img/ 폴더에 넣고 image: 'assets/img/파일명.jpg'
+   - image 가 null 이면 cover 설정으로 자동 생성된 표지가 보입니다.
+   ========================================================================== */
+
+window.SITE = {
+  name: 'Isabelle Choi',
+  role: 'Product & Interaction Designer',
+  location: 'Seoul, KR',
+  timezone: 'Asia/Seoul',
+  available: true, // 상단 "Available for work" 배지 표시 여부
+  portrait: null, // About 페이지 사진. 예: 'assets/img/me.jpg' (없으면 픽셀 "Hi!" 애니메이션)
+
+  // 푸터 아이콘 링크
+  email: 'hello@yourdomain.com',
+  twitter: 'https://x.com/bingsome',
+  linkedin: 'https://www.linkedin.com/in/isabelleyoorichoi/',
+
+  intro:
+    'I design interfaces that feel alive — products where every tap, scroll and hover has a reason to move.',
+};
+
+window.PROJECTS = [
+  {
+    slug: 'inkbleed-type-system',
+    title: 'Inkbleed Type System',
+    category: 'Branding',
+    year: 2026,
+    client: 'Personal',
+    role: 'Type & Motion Design',
+    tools: ['Glyphs', 'Figma', 'After Effects'],
+    summary:
+      'A variable-feel type family that bleeds from blurred ink into crisp soft strokes — designed for screens that move.',
+    cover: { bg: '#155DFD', fg: '#FFFFFF', pattern: 'pixels', glyph: 'Aa' },
+    image: null,
+    likes: 128,
+    views: 2410,
+    featured: true,
+    sections: [
+      { heading: 'Challenge', text: 'Build a display face that carries motion even when it stands still.' },
+      { heading: 'Approach', text: 'Five cuts share one skeleton, from ExBlurred to Soft 700, so the type can animate between states.' },
+      { heading: 'Outcome', text: 'Used across a brand refresh, motion toolkit and this very portfolio.' },
+    ],
+  },
+  {
+    slug: 'pulse-banking-app',
+    title: 'Pulse — Banking App',
+    category: 'UI/UX',
+    year: 2025,
+    client: 'Pulse Fintech',
+    role: 'Lead Product Designer',
+    tools: ['Figma', 'ProtoPie', 'Rive'],
+    summary: 'A calmer money app: micro-interactions that make balances, transfers and alerts feel human.',
+    cover: { bg: '#F2F5FF', fg: '#155DFD', pattern: 'rings', glyph: '₩' },
+    image: null,
+    likes: 342,
+    views: 8120,
+    featured: true,
+    sections: [
+      { heading: 'Challenge', text: 'Transfers felt risky; users double-checked every step and dropped off.' },
+      { heading: 'Approach', text: 'Progressive confirmation with tactile motion and clear, reversible states.' },
+      { heading: 'Outcome', text: 'Transfer completion +23%, support tickets about mistakes −31%.' },
+    ],
+  },
+  {
+    slug: 'atlas-design-system',
+    title: 'Atlas Design System',
+    category: 'UI/UX',
+    year: 2025,
+    client: 'Atlas Inc.',
+    role: 'Design Systems',
+    tools: ['Figma', 'Storybook', 'Tokens Studio'],
+    summary: 'Tokens, components and motion principles shared by 40+ designers and engineers.',
+    cover: { bg: '#222222', fg: '#155DFD', pattern: 'grid', glyph: '◧' },
+    image: null,
+    likes: 205,
+    views: 5300,
+    featured: true,
+    sections: [
+      { heading: 'Challenge', text: 'Six product teams, six button styles, zero shared motion language.' },
+      { heading: 'Approach', text: 'A token pipeline from Figma to code, plus a motion spec with easing and duration scales.' },
+      { heading: 'Outcome', text: 'UI build time cut in half; one consistent feel across products.' },
+    ],
+  },
+  {
+    slug: 'hover-lab',
+    title: 'Hover Lab',
+    category: 'Interaction',
+    year: 2024,
+    client: 'Side project',
+    role: 'Interaction Design & Code',
+    tools: ['JavaScript', 'GSAP', 'Canvas'],
+    summary: 'A playground of 30 hover and cursor experiments, each one shipped as a tiny open-source snippet.',
+    cover: { bg: '#FFFFFF', fg: '#222222', pattern: 'dots', glyph: '↗' },
+    image: null,
+    likes: 512,
+    views: 12900,
+    sections: [
+      { heading: 'Idea', text: 'One interaction a day for a month, documented and open-sourced.' },
+      { heading: 'Process', text: 'Sketch, prototype in code, refine timing, publish.' },
+      { heading: 'Outcome', text: 'Featured in two design newsletters; 1.2k GitHub stars.' },
+    ],
+  },
+  {
+    slug: 'nook-editorial',
+    title: 'Nook Magazine',
+    category: 'Editorial',
+    year: 2024,
+    client: 'Nook Press',
+    role: 'Art Direction',
+    tools: ['InDesign', 'Figma'],
+    summary: 'A quarterly print and web magazine on slow living, with a modular grid that moves between paper and screen.',
+    cover: { bg: '#EAF0FF', fg: '#222222', pattern: 'stripes', glyph: 'N°' },
+    image: null,
+    likes: 97,
+    views: 1880,
+    sections: [
+      { heading: 'Challenge', text: 'One layout system for a 120-page print issue and a responsive website.' },
+      { heading: 'Approach', text: 'A 12-column modular grid with type scales mapped to both media.' },
+      { heading: 'Outcome', text: 'Four issues published; web reading time up 2.1×.' },
+    ],
+  },
+  {
+    slug: 'orbit-onboarding',
+    title: 'Orbit Onboarding',
+    category: 'Interaction',
+    year: 2023,
+    client: 'Orbit',
+    role: 'Product & Motion Designer',
+    tools: ['Figma', 'Rive', 'Lottie'],
+    summary: 'An onboarding flow that teaches through motion instead of tooltips.',
+    cover: { bg: '#155DFD', fg: '#EAF0FF', pattern: 'rings', glyph: '◎' },
+    image: null,
+    likes: 176,
+    views: 3920,
+    sections: [
+      { heading: 'Challenge', text: 'New users skipped five tooltip screens and never found key features.' },
+      { heading: 'Approach', text: 'Replaced tips with interactive moments users perform themselves.' },
+      { heading: 'Outcome', text: 'Day-7 retention +18%.' },
+    ],
+  },
+];
+
+window.TESTIMONIALS = [
+  {
+    quote:
+      'Rare mix of taste and rigor. Every interaction had a reason, and the prototypes made decisions easy for the whole team.',
+    name: 'Jamie Park',
+    title: 'Head of Product, Pulse Fintech',
+  },
+  {
+    quote: 'Our design system finally feels like one product. The motion spec alone saved us months.',
+    name: 'Alex Kim',
+    title: 'Engineering Manager, Atlas Inc.',
+  },
+  {
+    quote: 'Brought clarity to a messy brief and delivered work that people still talk about.',
+    name: 'Morgan Lee',
+    title: 'Creative Director, Nook Press',
+  },
+  {
+    quote: 'Fast, thoughtful, and genuinely fun to work with. The onboarding redesign moved our core metric.',
+    name: 'Sam Choi',
+    title: 'Founder, Orbit',
+  },
+  {
+    quote: 'Explains design decisions in a way engineers love. Handoffs were the smoothest I have seen.',
+    name: 'Riley Jung',
+    title: 'Senior Frontend Engineer',
+  },
+  {
+    quote: 'Details, details, details — and somehow still on time.',
+    name: 'Taylor Han',
+    title: 'Product Manager',
+  },
+];
+
+// "Worked with" 로고 띠에 보일 이름
+window.CLIENTS = ['Pulse', 'Atlas', 'Nook Press', 'Orbit', 'Studio Hue', 'Kite', 'Mono Labs', 'Field'];

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Testimonial — Isabelle Choi</title>
+  <meta name="description" content="What clients and collaborators say.">
+  <meta name="theme-color" content="#155DFD">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css?v=3">
+</head>
+<body data-page="testimonial" id="top">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero container">
+      <span class="eyebrow">Testimonial</span>
+      <h1 class="h-display" data-split>Kind words from<br><span class="blue">kind people.</span></h1>
+    </section>
+
+    <section class="container">
+      <div class="slider" data-reveal>
+        <div class="slider-track" id="sliderTrack"></div>
+        <div class="slider-ui">
+          <span class="slider-count" id="sliderCount"></span>
+          <div class="progress" id="sliderProgress"><span></span></div>
+          <button class="icon-btn" type="button" data-slide-prev aria-label="Previous testimonial"></button>
+          <button class="icon-btn" type="button" data-slide-next aria-label="Next testimonial"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head">
+        <div><span class="eyebrow">More notes</span><h2 class="h-2" data-split>From teammates &amp; clients</h2></div>
+      </div>
+      <div class="t-grid" id="tGrid"></div>
+    </section>
+
+    <section style="padding-bottom:clamp(60px,8vw,120px)">
+      <div class="container"><span class="eyebrow">Worked with</span></div>
+      <div class="marquee" data-marquee="clients" style="--speed:36s;margin-top:24px"><div class="marquee-track"></div></div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="assets/js/config.js?v=3"></script>
+  <script src="assets/js/main.js?v=3"></script>
+  <script src="assets/js/testimonial.js?v=3"></script>
+</body>
+</html>
