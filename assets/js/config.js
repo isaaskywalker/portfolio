@@ -58,6 +58,9 @@ window.PROJECTS = [
     summary: 'A logo and merchandise project for Kakao’s baseball club, designed in Illustrator and Photoshop.',
     cover: { bg: '#F2F5FF', fg: '#155DFD', pattern: 'rings', glyph: '₩' },
     image: 'assets/img/kajajam/cover.jpg',
+    gallery: [
+      'assets/img/kajajam/1.jpg',
+    ],
     likes: 342,
     views: 8120,
     featured: true,
