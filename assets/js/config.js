@@ -118,7 +118,7 @@ window.TESTIMONIALS = [
   },
   {
     quote: 'A quick learner with an inquisitive mind, Isabelle harnesses AI to develop creative solutions and generously shares her knowledge with others. She is exactly the kind of talent the AI era calls for.',
-    full: ``,
+    full: `Isabelle is a quick learner with a naturally inquisitive mind and a strong sense of curiosity. I have often seen her harness AI to develop creative solutions and produce innovative work. What I particularly appreciated was her willingness to share her knowledge and insights with others, creating a positive and collaborative environment. I believe she is exactly the kind of talent the AI era calls for.`,
     name: 'Seungkyu Park',
     title: 'Applied AI Engineer, Kakao Entertainment',
   },
