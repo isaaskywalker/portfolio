@@ -4,7 +4,7 @@ Static portfolio site — no build step. Plain HTML / CSS / JS, hosted on GitHub
 
 - Point color `#155DFD`, text `#222222`, white background
 - Type: **Inkbleed Sans** (ExBlurred · Blurred · Soft 400/500/700) in `assets/fonts/`
-- Pages: `index.html` (landing) · `work.html` · `about.html` · `testimonial.html`
+- Pages: `index.html` (landing) · `work.html` · `about.html` (추천사 "Working with me" 포함)
 
 ## 내용 바꾸기
 
@@ -28,7 +28,7 @@ About 페이지의 경력/역량 문구는 `about.html`에서 직접 수정합�
 - 5열 블루 와이프 페이지 전환, 스크롤 리빌, 숫자 카운트업
 - Work: 필터 (FLIP 애니메이션), Behance식 프로젝트 뷰어 (←/→/Esc, `work.html#slug` 딥링크), 하트 버튼
 - About: 커서를 피해 흩어지는 픽셀 포트레이트 (사진을 넣으면 hover 시 픽셀 → 선명)
-- Testimonial: 드래그 + 관성 슬라이더, 틸트/스포트라이트 카드
+- 추천사(About의 Working with me): 틸트/스포트라이트 카드, 클릭 시 전문 팝업
 - `prefers-reduced-motion` 지원
 
 ## 로컬에서 보기

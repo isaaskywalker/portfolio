@@ -420,6 +420,7 @@ body.no-scroll { overflow: hidden; }
 .slider-count { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; min-width: 52px; }
 
 .t-grid { columns: 3 300px; column-gap: 20px; }
+#kind-words { scroll-margin-top: 96px; }
 .t-item { break-inside: avoid; padding-bottom: 20px; }
 .t-card {
   margin: 0; padding: 28px; border: 1px solid var(--line); border-radius: var(--radius);

@@ -97,7 +97,6 @@
     ['index.html', 'Home', 'home'],
     ['work.html', 'Work', 'work'],
     ['about.html', 'About', 'about'],
-    ['testimonial.html', 'Testimonial', 'testimonial'],
   ];
   const headerEl = document.getElementById('site-header');
   if (headerEl) {
