@@ -147,22 +147,7 @@ window.TESTIMONIALS = [
     name: 'Seungkyu Park',
     title: 'Applied AI Engineer, Kakao Entertainment',
   },
-  {
-    quote: 'Fast, thoughtful, and genuinely fun to work with. The onboarding redesign moved our core metric.',
-    name: 'Sam Choi',
-    title: 'Founder, Orbit',
-  },
-  {
-    quote: 'Explains design decisions in a way engineers love. Handoffs were the smoothest I have seen.',
-    name: 'Riley Jung',
-    title: 'Senior Frontend Engineer',
-  },
-  {
-    quote: 'Details, details, details — and somehow still on time.',
-    name: 'Taylor Han',
-    title: 'Product Manager',
-  },
 ];
 
 // "Worked with" 로고 띠에 보일 이름
-window.CLIENTS = ['Pulse', 'Atlas', 'Nook Press', 'Orbit', 'Studio Hue', 'Kite', 'Mono Labs', 'Field'];
+window.CLIENTS = ['Arohanui', 'Kayajam', 'Hartz'];
