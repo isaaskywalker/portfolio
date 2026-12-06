@@ -79,7 +79,7 @@
       ${(p.sections || []).map((s) => `<div class="viewer-section" data-reveal><h3>${esc(s.heading)}</h3><p>${esc(s.text)}</p></div>`).join('')}
       <div class="viewer-gallery">
         ${(p.gallery && p.gallery.length
-          ? p.gallery.map((src, k) => `<img class="${k === 0 ? 'wide' : ''}" src="${esc(src)}" alt="" loading="lazy" data-reveal style="border-radius:18px">`).join('')
+          ? p.gallery.map((src, k) => `<img class="${k === 0 && p.gallery.length % 2 ? 'wide' : ''}" src="${esc(src)}" alt="" loading="lazy" data-reveal style="border-radius:18px">`).join('')
           : `<div class="ph wide" data-reveal><span>Project image — add <code>gallery</code> in config.js</span></div>
              <div class="ph" data-reveal>Detail</div><div class="ph" data-reveal style="--d:.1s">Detail</div>`)}
       </div>
