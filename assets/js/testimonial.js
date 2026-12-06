@@ -82,7 +82,6 @@
   const grid = document.getElementById('tGrid');
   if (grid) {
     grid.innerHTML = T.map((t, i) => `<div class="t-item" style="--d:${(i % 3) * 0.08}s" data-reveal><figure class="t-card t-open" ${openAttrs(i, t)}>
-      <div class="stars" aria-label="5 stars"><i></i><i></i><i></i><i></i><i></i></div>
       <p>${esc(t.quote)}</p><figcaption class="slide-foot">${person(t)}${more}</figcaption></figure></div>`).join('');
     observe(grid);
     if (finePointer && !reduceMotion) {
@@ -107,7 +106,6 @@
     modal.innerHTML = `<div class="t-modal-backdrop" data-close></div>
       <div class="t-modal-card" role="dialog" aria-modal="true" aria-labelledby="tModalName">
         <button class="icon-btn close t-modal-close" type="button" aria-label="Close" data-close>${ICONS.close}</button>
-        <div class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
         <div class="t-modal-body"></div>
         <div class="t-modal-person"></div>
       </div>`;
