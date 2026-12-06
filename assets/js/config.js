@@ -104,8 +104,10 @@ window.PROJECTS = [
     summary: 'An interview pitch built on one question: what does SM have that no other agency can? My answer was heritage, and a remake of H.O.T.’s “Candy” that stays true to the 90s.',
     cover: { bg: '#155DFD', fg: '#FFFFFF', pattern: 'stripes', glyph: '’96' },
     image: 'assets/img/candy/cover.jpg',
-    credit: 'Image © SM Entertainment, NCT DREAM “Candy” (2022). Used for reference only.',
-    gallery: [],
+    credit: 'Images © SM Entertainment, NCT DREAM “Candy” (2022). Used for reference only.',
+    gallery: [
+      'assets/img/candy/1.jpg',
+    ],
     likes: 0,
     views: 0,
     sections: [
