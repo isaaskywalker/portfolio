@@ -319,6 +319,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .viewer-content { max-width: 1100px; margin: 0 auto; padding: 48px var(--gutter) 120px; }
 .viewer-hero { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; margin: 32px 0 48px; }
 .viewer-hero.is-image { aspect-ratio: auto; }
+.viewer-credit { margin: -36px 0 48px; font-size: 13px; color: var(--muted); }
 .viewer-hero.is-image img { width: 100%; height: auto; }
 .viewer-hero .cover-glyph { font-size: clamp(90px, 16vw, 220px); }
 .viewer-meta { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; padding: 24px 0; border-block: 1px solid var(--line); margin-bottom: 56px; }
