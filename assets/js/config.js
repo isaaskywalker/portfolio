@@ -38,8 +38,6 @@ window.PROJECTS = [
     gallery: [
       'assets/img/inkbleed/1.jpg',
     ],
-    likes: 128,
-    views: 2410,
     featured: true,
     sections: [
       { heading: 'Challenge', text: 'Build a display face that carries motion even when it stands still.' },
@@ -62,8 +60,6 @@ window.PROJECTS = [
       'assets/img/hartz/1.jpg',
       'assets/img/hartz/2.jpg',
     ],
-    likes: 0,
-    views: 0,
     featured: true,
     sections: [
       { heading: 'Concept', text: 'Hartz is a fictional fashion brand I created as a personal project, inspired by Asian aesthetics.' },
@@ -84,8 +80,6 @@ window.PROJECTS = [
     gallery: [
       'assets/img/kayajam/1.jpg',
     ],
-    likes: 342,
-    views: 8120,
     featured: true,
     sections: [
       { heading: 'Challenge', text: 'Create a distinctive visual identity for KAYAJAM, Kakao’s employee baseball club, that captures the team’s spirit and fosters a sense of belonging among its members.' },
@@ -108,8 +102,6 @@ window.PROJECTS = [
     gallery: [
       'assets/img/candy/1.jpg',
     ],
-    likes: 0,
-    views: 0,
     sections: [
       { heading: 'Context', text: 'During an interview at SM Entertainment in May 2021, I was asked what project I would want to lead. Rather than pitching something any agency could do, I wanted to propose a project only SM could make.' },
       { heading: 'Insight', text: 'So I asked myself what SM owns that no other agency can ever have. My answer was heritage: decades of songs, artists and shared memories that shaped K-pop itself. Instead of following what other agencies were doing, SM could turn its own history into its strongest asset.' },

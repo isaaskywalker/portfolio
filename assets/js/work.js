@@ -115,7 +115,7 @@
 
   grid.addEventListener('click', (e) => {
     const card = e.target.closest('.card');
-    if (!card || e.target.closest('[data-like]')) return;
+    if (!card) return;
     if (e.metaKey || e.ctrlKey) return;
     e.preventDefault();
     open(card.dataset.slug);

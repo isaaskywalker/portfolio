@@ -32,57 +32,16 @@
       <span class="cover-glyph">${esc(c.glyph || p.title.charAt(0))}</span></div>`;
   }
 
-  /* Liked state (per browser) */
-  const LIKE_KEY = 'pf-liked';
-  const getLiked = () => { try { return JSON.parse(localStorage.getItem(LIKE_KEY) || '[]'); } catch { return []; } };
-  const setLiked = (arr) => { try { localStorage.setItem(LIKE_KEY, JSON.stringify(arr)); } catch {} };
-
   function cardHTML(p, i = 0) {
-    const liked = getLiked().includes(p.slug);
     return `<a class="card" href="work.html#${esc(p.slug)}" data-slug="${esc(p.slug)}" data-cat="${esc(p.category)}" data-reveal style="--d:${(i % 3) * 0.08}s">
       <div class="card-media">${coverHTML(p)}
         <div class="card-overlay"><span class="title">${esc(p.title)}</span><span>${ICONS.arrowUpRight.replace('<svg', '<svg width="22" height="22"')}</span></div>
       </div>
       <div class="card-info">
         <div><h3 class="card-title">${esc(p.title)}</h3><span class="card-cat">${esc(p.category)} · ${esc(p.year)}</span></div>
-        <div class="card-stats">
-          <button class="like-btn${liked ? ' is-liked' : ''}" type="button" aria-pressed="${liked}" aria-label="Appreciate ${esc(p.title)}" data-like="${esc(p.slug)}">${ICONS.heart}<span>${fmt(p.likes + (liked ? 1 : 0))}</span></button>
-          <span class="stat">${ICONS.eye}${fmt(p.views)}</span>
-        </div>
       </div>
     </a>`;
   }
-
-  /* Like button (delegated) */
-  document.addEventListener('click', (e) => {
-    const btn = e.target.closest('[data-like]');
-    if (!btn) return;
-    e.preventDefault();
-    e.stopPropagation();
-    const slug = btn.dataset.like;
-    const p = (window.PROJECTS || []).find((x) => x.slug === slug);
-    let liked = getLiked();
-    const on = !liked.includes(slug);
-    liked = on ? [...liked, slug] : liked.filter((s) => s !== slug);
-    setLiked(liked);
-    document.querySelectorAll(`[data-like="${CSS.escape(slug)}"]`).forEach((b) => {
-      b.classList.toggle('is-liked', on);
-      b.setAttribute('aria-pressed', on);
-      b.querySelector('span').textContent = fmt(p.likes + (on ? 1 : 0));
-    });
-    if (on && !reduceMotion) {
-      btn.classList.remove('pop'); void btn.offsetWidth; btn.classList.add('pop');
-      for (let i = 0; i < 8; i++) {
-        const s = document.createElement('i');
-        s.className = 'burst';
-        const a = (Math.PI * 2 * i) / 8;
-        s.style.setProperty('--x', Math.cos(a) * 22 + 'px');
-        s.style.setProperty('--y', Math.sin(a) * 22 + 'px');
-        btn.appendChild(s);
-        setTimeout(() => s.remove(), 650);
-      }
-    }
-  });
 
   /* Fill [data-site="key"] with config values */
   document.querySelectorAll('[data-site]').forEach((el) => {
