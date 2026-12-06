@@ -74,15 +74,12 @@
         <div><dt>Client</dt><dd>${esc(p.client)}</dd></div>
         <div><dt>Role</dt><dd>${esc(p.role)}</dd></div>
         <div><dt>Year</dt><dd>${esc(p.year)}</dd></div>
-        <div><dt>Tools</dt><dd>${(p.tools || []).map(esc).join(', ')}</dd></div>
+        ${p.tools && p.tools.length ? `<div><dt>Tools</dt><dd>${p.tools.map(esc).join(', ')}</dd></div>` : ''}
       </dl>
       ${(p.sections || []).map((s) => `<div class="viewer-section" data-reveal><h3>${esc(s.heading)}</h3><p>${esc(s.text)}</p></div>`).join('')}
-      <div class="viewer-gallery">
-        ${(p.gallery && p.gallery.length
-          ? p.gallery.map((src, k) => `<img class="${k === 0 && p.gallery.length % 2 ? 'wide' : ''}" src="${esc(src)}" alt="" loading="lazy" data-reveal style="border-radius:18px">`).join('')
-          : `<div class="ph wide" data-reveal><span>Project image — add <code>gallery</code> in config.js</span></div>
-             <div class="ph" data-reveal>Detail</div><div class="ph" data-reveal style="--d:.1s">Detail</div>`)}
-      </div>
+      ${p.gallery && p.gallery.length ? `<div class="viewer-gallery">
+        ${p.gallery.map((src, k) => `<img class="${k === 0 && p.gallery.length % 2 ? 'wide' : ''}" src="${esc(src)}" alt="" loading="lazy" data-reveal style="border-radius:18px">`).join('')}
+      </div>` : ''}
       <a class="viewer-next" href="#${esc(next.slug)}" data-next>
         <span class="label">Next project</span>
         <span class="name">${esc(next.title)}</span>

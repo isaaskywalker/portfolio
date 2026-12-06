@@ -93,6 +93,28 @@ window.PROJECTS = [
       { heading: 'Outcome', text: 'A unified visual identity and a collection of merchandise that express the club’s personality, translating its shared passion for baseball into tangible design assets.' },
     ],
   },
+  {
+    slug: 'nct-dream-candy',
+    title: 'NCT DREAM — “Candy”',
+    category: 'Creative Strategy',
+    year: 2022,
+    client: 'Interview proposal',
+    role: 'Creative Strategy',
+    tools: [],
+    summary: 'An interview pitch built on one question: what does SM have that no other agency can? My answer was heritage, and a remake of H.O.T.’s “Candy” that stays true to the 90s.',
+    cover: { bg: '#155DFD', fg: '#FFFFFF', pattern: 'stripes', glyph: '’96' },
+    image: null,
+    gallery: [],
+    likes: 0,
+    views: 0,
+    sections: [
+      { heading: 'Context', text: 'During an interview at SM Entertainment, I was asked what project I would want to lead. Rather than pitching something any agency could do, I wanted to propose a project only SM could make.' },
+      { heading: 'Insight', text: 'So I asked myself what SM owns that no other agency can ever have. My answer was heritage: decades of songs, artists and shared memories that shaped K-pop itself. Instead of following what other agencies were doing, SM could turn its own history into its strongest asset.' },
+      { heading: 'Proposal', text: 'I suggested having NCT remake H.O.T.’s “Candy”. The key was not to reinterpret the song, but to keep the 90s original as intact as possible, so the remake would carry the original’s memories and charm into a new generation.' },
+      { heading: 'What happened', text: 'About ten months later, SM released NCT DREAM’s “Candy”, with a music video that paid homage to the 90s original. This was SM’s own project and I take no credit for it. It was a lucky coincidence that we landed on the same idea, and it was warmly received by fans across generations.' },
+      { heading: 'What I took from it', text: 'Seeing the same direction resonate so widely confirmed something I believe: the most powerful ideas often come from what a brand already owns. Whenever I start a project, I ask the same question: what can only this brand do?' },
+    ],
+  },
 ];
 
 /* 추천사
