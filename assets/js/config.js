@@ -25,7 +25,7 @@ window.SITE = {
 window.PROJECTS = [
   {
     slug: 'setlog-effect-frames',
-    title: 'Setlog Effect Frames',
+    title: 'Frame Effect Design',
     category: 'Design',
     year: 2026,
     client: 'Setlog',
@@ -35,6 +35,7 @@ window.PROJECTS = [
     cover: { bg: '#155DFD', fg: '#FFFFFF', pattern: 'rings', glyph: 'Fx' },
     image: null, // GIF/MP4 받으면 'assets/img/setlog/cover.mp4' 등으로 교체
     gallery: [],
+    featured: true,
     sections: [
       { heading: 'Challenge', text: 'Create frames that people would genuinely enjoy using in a diary-style app built for sharing everyday moments.' },
       { heading: 'Approach', text: 'Using a range of tools, I designed effects that fit different moments and are fun to share with friends.' },
@@ -98,7 +99,7 @@ window.PROJECTS = [
     gallery: [
       'assets/img/kayajam/1.jpg',
     ],
-    featured: true,
+    featured: false,
     sections: [
       { heading: 'Challenge', text: 'Create a distinctive visual identity for KAYAJAM, Kakao’s employee baseball club, that captures the team’s spirit and fosters a sense of belonging among its members.' },
       { heading: 'Approach', text: 'Developed a recognisable logo and a cohesive visual identity inspired by baseball culture and team spirit. Using Adobe Illustrator and Photoshop, I extended the design across merchandise while maintaining visual consistency.' },
