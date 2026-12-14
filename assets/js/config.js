@@ -33,7 +33,7 @@ window.PROJECTS = [
     tools: [], // 비공개
     summary: 'A collection of effect frames designed for Setlog.',
     cover: { bg: '#155DFD', fg: '#FFFFFF', pattern: 'rings', glyph: 'Fx' },
-    image: null, // GIF/MP4 받으면 'assets/img/setlog/cover.mp4' 등으로 교체
+    image: 'assets/img/setlog/cover.mp4',
     gallery: [],
     featured: true,
     sections: [
