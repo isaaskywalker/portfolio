@@ -34,6 +34,8 @@ window.PROJECTS = [
     summary: 'A collection of effect frames designed for Setlog.',
     cover: { bg: '#155DFD', fg: '#FFFFFF', pattern: 'rings', glyph: 'Fx' },
     image: 'assets/img/setlog/cover.mp4',
+    fit: 'contain', // 카드에서 잘리지 않고 전체가 보이게
+    fitBg: '#FFFFFF', // 남는 여백 색
     gallery: [],
     featured: true,
     sections: [

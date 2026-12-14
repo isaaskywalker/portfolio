@@ -43,7 +43,7 @@
 
   function cardHTML(p, i = 0) {
     return `<a class="card" href="work.html#${esc(p.slug)}" data-slug="${esc(p.slug)}" data-cat="${esc(p.category)}" data-reveal style="--d:${(i % 3) * 0.08}s">
-      <div class="card-media">${coverHTML(p)}
+      <div class="card-media${p.fit === 'contain' ? ' is-contain' : ''}"${p.fit === 'contain' && p.fitBg ? ` style="background:${esc(p.fitBg)}"` : ''}>${coverHTML(p)}
         <div class="card-overlay"><span class="title">${esc(p.title)}</span><span>${ICONS.arrowUpRight.replace('<svg', '<svg width="22" height="22"')}</span></div>
       </div>
       <div class="card-info">
