@@ -24,6 +24,24 @@ window.SITE = {
 
 window.PROJECTS = [
   {
+    slug: 'setlog-effect-frames',
+    title: 'Setlog Effect Frames',
+    category: 'Design',
+    year: 2026,
+    client: 'Setlog',
+    role: 'Effect Designer',
+    tools: [], // 비공개
+    summary: 'A collection of effect frames designed for Setlog.',
+    cover: { bg: '#155DFD', fg: '#FFFFFF', pattern: 'rings', glyph: 'Fx' },
+    image: null, // GIF/MP4 받으면 'assets/img/setlog/cover.mp4' 등으로 교체
+    gallery: [],
+    sections: [
+      { heading: 'Challenge', text: 'Create frames that people would genuinely enjoy using in a diary-style app built for sharing everyday moments.' },
+      { heading: 'Approach', text: 'Using a range of tools, I designed effects that fit different moments and are fun to share with friends.' },
+      { heading: 'Outcome', text: 'Used across the world via Setlog.' },
+    ],
+  },
+  {
     slug: 'inkbleed-type-system',
     title: 'Inkbleed Type System',
     category: 'Branding',
