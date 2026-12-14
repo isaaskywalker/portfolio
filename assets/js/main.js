@@ -24,9 +24,18 @@
   const safeUrl = (u) => (/^(https?:\/\/|mailto:)/i.test(String(u || '').trim()) ? String(u).trim() : '#');
   const fmt = (n) => (n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/, '') + 'k' : String(n));
 
-  /* Cover (generated or image) */
+  /* Image, GIF or looping video (.mp4 / .webm plays like a GIF: muted, looped, inline) */
+  const isVideo = (src) => /\.(mp4|webm|mov)(\?.*)?$/i.test(String(src || ''));
+  function mediaHTML(src, alt = '', attrs = '') {
+    if (isVideo(src)) {
+      return `<video src="${esc(src)}" ${reduceMotion ? '' : 'autoplay '}muted loop playsinline preload="metadata" aria-label="${esc(alt)}"${attrs}></video>`;
+    }
+    return `<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy"${attrs}>`;
+  }
+
+  /* Cover (generated, image, GIF or video) */
   function coverHTML(p, opts = {}) {
-    if (p.image) return `<img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy">`;
+    if (p.image) return mediaHTML(p.image, p.title);
     const c = p.cover || {};
     return `<div class="cover p-${esc(c.pattern || 'grid')}" style="--bg-c:${esc(c.bg || '#155DFD')};--fg-c:${esc(c.fg || '#fff')}">
       <span class="cover-glyph">${esc(c.glyph || p.title.charAt(0))}</span></div>`;
@@ -270,7 +279,7 @@
     track.innerHTML = html + html;
   });
 
-  window.UI = { esc, ICONS, fmt, coverHTML, cardHTML, observe, magnetic, showToast, reduceMotion, finePointer };
+  window.UI = { esc, ICONS, fmt, mediaHTML, coverHTML, cardHTML, observe, magnetic, showToast, reduceMotion, finePointer };
 
   observe();
   magnetic();

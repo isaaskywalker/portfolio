@@ -19,6 +19,14 @@ Static portfolio site — no build step. Plain HTML / CSS / JS, hosted on GitHub
 | 추천사 | `TESTIMONIALS` 배열 |
 | 클라이언트 로고 띠 | `CLIENTS` 배열 |
 
+### GIF · 영상 넣기
+
+`image`(표지)와 `gallery` 항목에는 jpg/png 외에 **GIF, MP4, WebM**도 그대로 넣을 수 있어요. 랜딩의 Selected work 카드, Work 그리드, 프로젝트 뷰어 모두 자동으로 무한 반복 재생됩니다.
+
+- `.gif`: 이미지처럼 그대로 루프
+- `.mp4` / `.webm`: 소리 없이 자동재생 + 루프 (GIF처럼 보이지만 용량이 훨씬 작음, 권장)
+- GIF를 MP4로 바꾸기: `ffmpeg -i in.gif -movflags +faststart -pix_fmt yuv420p -vf "scale=trunc(iw/2)*2:trunc(ih/2)*2" out.mp4`
+
 About 페이지의 경력/역량 문구는 `about.html`에서 직접 수정합니다.
 
 ## 인터랙션

@@ -1,6 +1,6 @@
 /* Work grid, filters (FLIP), and Behance-style project viewer */
 (() => {
-  const { esc, ICONS, coverHTML, cardHTML, observe, magnetic, reduceMotion } = window.UI;
+  const { esc, ICONS, mediaHTML, coverHTML, cardHTML, observe, magnetic, reduceMotion } = window.UI;
   const P = window.PROJECTS || [];
 
   /* Home: featured cards */
@@ -79,7 +79,7 @@
       </dl>
       ${(p.sections || []).map((s) => `<div class="viewer-section" data-reveal><h3>${esc(s.heading)}</h3><p>${esc(s.text)}</p></div>`).join('')}
       ${p.gallery && p.gallery.length ? `<div class="viewer-gallery">
-        ${p.gallery.map((src, k) => `<img class="${k === 0 && p.gallery.length % 2 ? 'wide' : ''}" src="${esc(src)}" alt="" loading="lazy" data-reveal style="border-radius:18px">`).join('')}
+        ${p.gallery.map((src, k) => mediaHTML(src, '', ` class="${k === 0 && p.gallery.length % 2 ? 'wide' : ''}" data-reveal style="border-radius:18px"`)).join('')}
       </div>` : ''}
       <a class="viewer-next" href="#${esc(next.slug)}" data-next>
         <span class="label">Next project</span>
