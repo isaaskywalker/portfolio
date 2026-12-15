@@ -26,6 +26,7 @@ Static portfolio site — no build step. Plain HTML / CSS / JS, hosted on GitHub
 - `.gif`: 이미지처럼 그대로 루프
 - `.mp4` / `.webm`: 소리 없이 자동재생 + 루프 (GIF처럼 보이지만 용량이 훨씬 작음, 권장)
 - 카드에서 잘리지 않게 전체를 보이려면 프로젝트에 `fit: 'contain'`, 여백 색은 `fitBg: '#FFFFFF'`
+- 상세 갤러리를 한 줄에 하나씩 크게 보이려면 `galleryWide: true`
 - GIF를 MP4로 바꾸기: `ffmpeg -i in.gif -movflags +faststart -pix_fmt yuv420p -vf "scale=trunc(iw/2)*2:trunc(ih/2)*2" out.mp4`
 
 About 페이지의 경력/역량 문구는 `about.html`에서 직접 수정합니다.
