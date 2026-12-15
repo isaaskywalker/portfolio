@@ -38,7 +38,6 @@ window.PROJECTS = [
     fitBg: '#FFFFFF', // 남는 여백 색
     gallery: [
       'assets/img/setlog/1.mp4',
-      'assets/img/setlog/2.mp4',
     ],
     galleryWide: true, // 갤러리를 한 줄에 하나씩 크게
     featured: true,
