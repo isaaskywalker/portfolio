@@ -36,7 +36,9 @@ window.PROJECTS = [
     image: 'assets/img/setlog/cover.mp4',
     fit: 'contain', // 카드에서 잘리지 않고 전체가 보이게
     fitBg: '#FFFFFF', // 남는 여백 색
-    gallery: [],
+    gallery: [
+      'assets/img/setlog/1.mp4',
+    ],
     featured: true,
     sections: [
       { heading: 'Challenge', text: 'Create frames that people would genuinely enjoy using in a diary-style app built for sharing everyday moments.' },
